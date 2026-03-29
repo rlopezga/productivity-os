@@ -44,10 +44,6 @@ Responsabilidades:
 
 Buzón de señales y aprendizaje.
 
-### `atenea-platform`
-
-Gobierno técnico y arquitectura.
-
 ## Regla principal
 
 `productivity-os` debe operar sobre tareas y objetivos provenientes de `atenea`, no crear un sistema paralelo de verdad operativa.
